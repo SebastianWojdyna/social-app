@@ -1,6 +1,6 @@
 const admin = require("firebase-admin");
 
-const serviceAccountPath = "C:/Users/48783/Downloads/social-app-new-f63ab-3d8ae0a0161a.json";
+const serviceAccountPath = "path/to/social-app-new-xxx.json";
 const serviceAccount = require(serviceAccountPath);
 
 admin.initializeApp({
@@ -18,7 +18,7 @@ async function main() {
     android: {
       priority: "high",
     },
-    // data jest opcjonalne
+    // data jest opcjonalna
     data: {
       type: "maintenance",
     },
